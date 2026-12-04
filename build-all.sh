@@ -49,7 +49,6 @@ TARGETS=(
   "rango-CP2A.260705.006"      # Pixel 10 Pro Fold
   "blazer-CP2A.260705.006"     # Pixel 10 Pro
   "frankel-CP2A.260705.006"    # Pixel 10
-  "mustang-CP3A.261005.005"    # Pixel 10 Pro XL (Android 17, October 2026)
   "mustang-CP2A.260705.006"    # Pixel 10 Pro XL (Android 17)
   "mustang-BD1A.250702.001"    # Pixel 10 Pro XL (Android 16)
   "comet-CP2A.260705.006"      # Pixel 9 Pro Fold
@@ -58,7 +57,7 @@ TARGETS=(
   "husky-CP2A.260705.006"      # Pixel 8 Pro
   "shiba-CP2A.260705.006"      # Pixel 8
   "akita-CP2A.260805.005"      # Pixel 8a
-  "lynx-CP2A.260705.006" 	   # Pixel 7a
+  "lynx-CP2A.260705.006"       # Pixel 7a
   "cheetah-CP2A.260705.006"    # Pixel 7 Pro
   "panther-CP2A.260705.006"    # Pixel 7
   "bluejay-CP2A.260705.006"    # Pixel 6a (Android 17)
@@ -66,6 +65,8 @@ TARGETS=(
   "oriole-CP2A.260705.006"     # Pixel 6
   "raven-CP2A.260705.006"      # Pixel 6 Pro
 )
+
+# mustang-CP3A.261005.005 - Pixel 10 Pro XL (Android 17, October 2026) is a WIP.
 
 echo ""
 echo "═══ Step 1/3: Build native helper (libcve43499root.so) ═══"

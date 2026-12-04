@@ -39,7 +39,7 @@ Root My Pixel lets you *temporarily* gain root access with BakaSU in just one ta
 | Device                | Codename   | Supported Builds   | Kernel KMI      | Tested |
 |:----------------------|:-----------|:------------------|:----------------|:--------|
 | **Pixel 11**          | `cubs`     | `CD1A.260618.001.C2` | `android16-6.12`| ✅      |
-| **Pixel 11 Pro**      | `grizzly`  | `CD1A.260618.001.C2` | `android16-6.12`| ✅      |
+| **Pixel 11 Pro**      | `grizzly`  | `CD1A.260618.001.C2`<br>`CD1A.261005.003` | `android16-6.12`| ✅      |
 | **Pixel 11 Pro XL**   | `kodiak`   | `CD1A.260618.001.C2` | `android16-6.12`| ✅      |
 | **Pixel 11 Pro Fold** | `yogi`     | `CD1A.260618.001.C3` | `android16-6.12`| ✅      |
 | **Pixel 10**          | `frankel`  | `CP2A.260705.006` | `android15-6.6` | ✅      |
