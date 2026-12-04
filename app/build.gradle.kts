@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId = "com.alex193a.rootmypixel"
-        minSdk = 33
+        minSdk = 29
         targetSdk = 36
         versionCode = 6
         versionName = "1.5"

@@ -1,5 +1,13 @@
 {
   "profiles": [
+      {
+      "profileId": "mustang-BD1A.250702.001",
+      "codename": "mustang",
+      "kernelRelease": "6.6.82-android15-8",
+      "buildDisplay": "BD1A.250702.001",
+      "exploitAsset": "exploits/mustang-BD1A.250702.001.so",
+      "kmi": "android15-6.6"
+    },
     {
       "profileId": "mustang-CP2A.260705.006",
       "codename": "mustang",
@@ -8,12 +16,12 @@
       "exploitAsset": "exploits/mustang-CP2A.260705.006.so",
       "kmi": "android15-6.6"
     },
-    {
-      "profileId": "mustang-BD1A.250702.001",
+	{
+      "profileId": "mustang-CP3A.261005.005",
       "codename": "mustang",
-      "kernelRelease": "6.6.82-android15-8",
-      "buildDisplay": "BD1A.250702.001",
-      "exploitAsset": "exploits/mustang-BD1A.250702.001.so",
+      "kernelRelease": "6.6.127-android15-8",
+      "buildDisplay": "CP3A.261005.005",
+      "exploitAsset": "exploits/mustang-CP3A.261005.005.so",
       "kmi": "android15-6.6"
     },
     {
@@ -216,6 +224,14 @@
       "exploitAsset": "exploits/grizzly-CD1A.260618.001.C2.so",
       "kmi": "android16-6.12"
     },
+	{
+	  "profileId": "grizzly-CD1A.261005.003",
+      "codename": "grizzly",
+      "kernelRelease": "6.12.69-android16-6",
+      "buildDisplay": "CD1A.261005.003",
+      "exploitAsset": "exploits/grizzly-CD1A.261005.003.so",
+      "kmi": "android16-6.12"
+	},
     {
       "profileId": "cubs-CD1A.260618.001.C2",
       "codename": "cubs",
@@ -239,6 +255,14 @@
       "buildDisplay": "CD1A.260618.001.C3",
       "exploitAsset": "exploits/yogi-CD1A.260618.001.C3.so",
       "kmi": "android16-6.12"
+    },
+    {
+      "profileId": "bkl-HUAWEIBKL-L09S-10.0.0.177C432",
+      "codename": "HWBKL",
+      "kernelRelease": "4.14.116",
+      "buildDisplay": "BKL-L09 10.0.0.177(C432E4R1P4)",
+      "exploitAsset": "exploits/bkl-HUAWEIBKL-L09S-10.0.0.177C432.so",
+      "kmi": "android10-4.14"
     }
   ]
 }
